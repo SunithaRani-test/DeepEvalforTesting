@@ -18,3 +18,11 @@ deepeval
 pytest
 
 litellm
+
+sentence-transformers
+PyGithub
+watchdog
+
+langgraph
+
+
