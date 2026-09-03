@@ -24,5 +24,7 @@ PyGithub
 watchdog
 
 langgraph
+ddgs
+
 
 
